@@ -1,0 +1,141 @@
+h1 {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+p {
+  text-align: center;
+}
+.shop-image-section {
+  filter: brightness(70%);
+  gap: 1rem;
+  margin-right: 7rem;
+}
+.shop-image-section img {
+  border-radius: 12px;
+}
+.shop-2img {
+  margin-left: 12rem;
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  grid-template-areas:
+    "img1 img3"
+    "img2 img3";
+  gap: 20px;
+}
+.img1 {
+  grid-area: img1;
+  position: relative;
+}
+.text1 {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  margin-top: 3rem;
+  margin-left: 4rem;
+}
+.img2 {
+  grid-area: img2;
+  position: relative;
+}
+.text2 {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  margin-top: 4rem;
+  margin-left: 4rem;
+}
+.img3 {
+  grid-area: img3;
+  position: relative;
+}
+.text3 {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  margin-top: 8rem;
+  margin-left: 14rem;
+}
+
+.first-section {
+  margin-top: 10rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.first-section .first-img1 img {
+  width: 35%;
+}
+.first-text {
+  font-size: 20px;
+  color: grey;
+  margin-left: 2rem;
+  width: 30%;
+}
+.first-img2 {
+  position: absolute;
+  bottom: 28rem;
+  left: 38rem;
+  width: 20%;
+  filter: drop-shadow(-8px 7px 2px gray);
+}
+
+/* ///////////////////////////////// */
+@media only screen and (max-width: 600px) {
+  .text3 {
+    margin-top: 30px;
+    margin-left: 10px;
+    width: 100%;
+    font-size: 30px;
+  }
+  .shop-2img {
+    margin-left: 8rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .shop-image-section img {
+    border-radius: 12px;
+    width: 100%;
+  }
+  .first-section {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+  }
+  .first-section img:first-child {
+    width: 90%;
+  }
+
+  .first-text {
+    width: 90%;
+  }
+  .first-img2 {
+    position: absolute;
+    bottom: 26rem;
+    left: 20rem;
+    width: 38%;
+    filter: drop-shadow(-8px 7px 2px gray);
+  }
+}
